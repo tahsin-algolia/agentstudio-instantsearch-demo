@@ -24,10 +24,6 @@ import { useState, useEffect } from 'react';
 import { AISearchSummary } from '../components/AiSearchSummary';
 
 
-function VirtualSearchBox() {
-  useSearchBox();
-  return null;
-}
 
 export default function SearchPage() {
   const { category } = useParams<{ category: string }>();
@@ -58,7 +54,6 @@ export default function SearchPage() {
           </div>
 
           <div className="flex gap-12">
-            {/* Filters Sidebar */}
             <aside className="w-64 flex-shrink-0 hidden lg:block">
               <div className="sticky top-8 space-y-8">
                 <DynamicWidgets facets={["*"]} maxValuesPerFacet={1000}>
@@ -94,12 +89,10 @@ export default function SearchPage() {
               </div>
             </aside>
 
-            {/* Main Content */}
             <div className="flex-1">
-              {/* AI Search Summary */}
-              <AISearchSummary />
+              {/* AI Search Summary- WIP */}
+              {/* <AISearchSummary /> */}
               
-              {/* Product Grid */}
               <Hits 
                 hitComponent={ProductCard}
                 classNames={{
@@ -109,7 +102,6 @@ export default function SearchPage() {
                 }}
               />
 
-              {/* Pagination */}
               <div className="flex justify-center">
                 <Pagination 
                   classNames={{
