@@ -47,7 +47,7 @@ export function ChatWithRefineTool() {
   const { addItem, items, totalItems, totalPrice } = useCart();
   return (
     <Chat
-      agentId="ca91e49f-fbd7-4a0f-a53b-ded2dc5afb87"
+      agentId={import.meta.env.VITE_ALGOLIA_AGENT_ID || ''}
       itemComponent={ItemComponent}
       tools={{
         addToCart: {
