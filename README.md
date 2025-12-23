@@ -1,6 +1,8 @@
-# react-instantsearch-app
+# Algolia Agent Studio + InstantSearch POC
 
-_This project was generated with [create-instantsearch-app](https://github.com/algolia/instantsearch/tree/master/packages/create-instantsearch-app) by [Algolia](https://algolia.com)._
+This is a proof-of-concept (POC) project demonstrating how you can integrate Algolia's Agent Studio with InstantSearch to build AI-powered search experiences.
+
+For more details on Agent Studio integration, see the [Algolia Agent Studio integration documentation](https://www.algolia.com/doc/guides/algolia-ai/agent-studio/how-to/integration).
 
 ## Get started
 

@@ -1,5 +1,5 @@
 {
-  "name": "react-instantsearch-app",
+  "name": "algolia-agent-studio-instantsearch-poc",
   "version": "1.0.0",
   "private": true,
   "type": "module",
@@ -31,8 +31,10 @@
   },
   "keywords": [
     "algolia",
+    "agent-studio",
     "InstantSearch",
     "React",
-    "react-instantsearch"
+    "react-instantsearch",
+    "poc"
   ]
 }
